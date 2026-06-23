@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HSK 2 - Lesson 11</title>
-    <!-- 引入 Tailwind CSS 进行样式排版 -->
+    <title>HSK 2 第11课：他比我大三岁</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- 引入 React 和 ReactDOM -->
     <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
-    <!-- 引入 Babel 编译 JSX -->
-    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <!-- 锁定 Babel 版本为 7.17.12，它默认使用经典的 JSX 转换模式，不会生成导致报错的 import 语句 -->
+    <script src="https://unpkg.com/@babel/standalone@7.17.12/babel.min.js"></script>
     <style>
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8fafc; }
         .no-scrollbar::-webkit-scrollbar { display: none; }
@@ -19,8 +17,6 @@
     </style>
 </head>
 <body class="flex flex-col min-h-screen">
-    
-    <!-- React 挂载点 -->
     <div id="root"></div>
 
     <script type="text/babel">
